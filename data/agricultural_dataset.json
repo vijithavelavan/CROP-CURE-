@@ -1,0 +1,37 @@
+[
+    {
+        "symptoms": "leaves turning yellow, yellowing leaves, yellow foliage, chlorosis",
+        "issue": "Nitrogen Deficiency",
+        "cause": "Lack of nitrogen in soil, poor soil fertility",
+        "fertilizer": "Urea (46-0-0) or Organic compost with high nitrogen",
+        "prevention": "Regular soil testing, crop rotation with legumes, organic matter addition"
+    },
+    {
+        "symptoms": "brown spots on leaves, leaf spots, brown patches, fungal spots",
+        "issue": "Fungal Disease (Leaf Spot)",
+        "cause": "High humidity, poor air circulation, wet conditions",
+        "fertilizer": "Balanced NPK (10-10-10) with copper-based fungicide",
+        "prevention": "Proper plant spacing, drip irrigation, fungicide spray schedule"
+    },
+    {
+        "symptoms": "wilting plants, drooping leaves, plant wilting, water stress",
+        "issue": "Water Stress",
+        "cause": "Insufficient or excessive watering, poor drainage",
+        "fertilizer": "Potassium-rich fertilizer (0-0-60) to improve water retention",
+        "prevention": "Consistent watering schedule, mulching, improve soil drainage"
+    },
+    {
+        "symptoms": "stunted growth, small plants, slow growth, poor development",
+        "issue": "Phosphorus Deficiency",
+        "cause": "Low phosphorus levels in soil, pH imbalance",
+        "fertilizer": "Superphosphate (0-46-0) or bone meal",
+        "prevention": "Soil pH management (6.0-7.0), organic matter addition"
+    },
+    {
+        "symptoms": "holes in leaves, eaten leaves, leaf damage, insect damage",
+        "issue": "Pest Infestation",
+        "cause": "Insect attack, caterpillars, beetles feeding on crops",
+        "fertilizer": "Neem-based organic fertilizer with pest control properties",
+        "prevention": "Integrated pest management, companion planting, beneficial insects"
+    }
+]

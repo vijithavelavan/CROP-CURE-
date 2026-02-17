@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="advisory-hero">
+    <div class="container">
+        <div class="advisory-header">
+            <h1 class="advisory-title">
+                <span class="title-icon">🌱</span>
+                <span>Describe Your Crop Challenge</span>
+            </h1>
+            <p class="advisory-subtitle">Our AI will analyze your problem and provide instant, expert recommendations</p>
+        </div>
+    </div>
+</section>
+
+<section class="advisory-main">
+    <div class="container">
+        <div class="advisory-interface">
+            <div class="query-panel">
+                <div class="panel-header">
+                    <h3>📝 Tell us about your crop problem</h3>
+                    <p>Describe symptoms in your preferred language</p>
+                </div>
+                
+                <div class="language-selector">
+                    <label for="language">🌍 Select Language:</label>
+                    <select id="language" class="language-dropdown">
+                        <option value="en">🇬🇧 English</option>
+                        <option value="ta">🇮🇳 தமிழ் (Tamil)</option>
+                        <option value="te">🇮🇳 తెలుగు (Telugu)</option>
+                        <option value="ml">🇮🇳 മലയാളം (Malayalam)</option>
+                        <option value="kn">🇮🇳 ಕನ್ನಡ (Kannada)</option>
+                    </select>
+                </div>
+                
+                <div class="query-input-container">
+                    <textarea id="queryInput" class="query-textarea" placeholder="Example: My tomato leaves are turning yellow and have brown spots...
+
+உதாரணம்: என் தக்காளி இலைகள் மஞ்சளாக மாறுகின்றன..."></textarea>
+                    <div class="input-footer">
+                        <div class="input-controls">
+                            <button id="micButton" class="mic-button" title="Voice Input">
+                                <span class="mic-icon">🎤</span>
+                                <span class="mic-text">Voice</span>
+                            </button>
+                            <span class="char-count">0 characters</span>
+                        </div>
+                        <button id="submitQuery" class="submit-button">
+                            <span class="button-text">🚀 Get AI Recommendation</span>
+                            <div class="button-loader hidden">
+                                <div class="loader-spinner"></div>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="loading" class="loading-panel hidden">
+                <div class="loading-animation">
+                    <div class="ai-brain">
+                        <div class="brain-pulse"></div>
+                        <span class="brain-icon">🧠</span>
+                    </div>
+                    <h3>AI is analyzing your query...</h3>
+                    <p>Processing multilingual crop data and generating recommendations</p>
+                    <div class="loading-steps">
+                        <div class="step active">✓ Understanding your problem</div>
+                        <div class="step">✓ Matching with crop database</div>
+                        <div class="step">✓ Generating recommendations</div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="results" class="results-panel hidden">
+                <div class="result-header">
+                    <h2>🎯 AI Diagnosis Complete</h2>
+                    <div class="confidence-badge">
+                        <span>Confidence: </span>
+                        <span id="confidence" class="confidence-score"></span>%
+                    </div>
+                </div>
+                
+                <div class="result-grid">
+                    <div class="result-card issue-card">
+                        <div class="card-header">
+                            <span class="card-icon">🔍</span>
+                            <h3>Identified Issue</h3>
+                        </div>
+                        <p id="issue" class="card-content"></p>
+                    </div>
+                    
+                    <div class="result-card cause-card">
+                        <div class="card-header">
+                            <span class="card-icon">🧬</span>
+                            <h3>Root Cause</h3>
+                        </div>
+                        <p id="cause" class="card-content"></p>
+                    </div>
+                    
+                    <div class="result-card fertilizer-card">
+                        <div class="card-header">
+                            <span class="card-icon">🌿</span>
+                            <h3>Recommended Treatment</h3>
+                        </div>
+                        <p id="fertilizer" class="card-content"></p>
+                    </div>
+                    
+                    <div class="result-card prevention-card">
+                        <div class="card-header">
+                            <span class="card-icon">🛡️</span>
+                            <h3>Prevention Strategy</h3>
+                        </div>
+                        <p id="prevention" class="card-content"></p>
+                    </div>
+                </div>
+                
+                <div class="result-actions">
+                    <button class="action-btn" onclick="window.print()">
+                        <span>🖨️ Print Report</span>
+                    </button>
+                    <button class="action-btn" onclick="location.reload()">
+                        <span>🔄 New Query</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

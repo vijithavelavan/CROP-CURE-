@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="how-it-works">
+    <div class="container">
+        <h1>🧠 How AgroBERT Works</h1>
+        
+        <div class="algorithm-explanation">
+            <h2>BERT-based Semantic Query Understanding</h2>
+            <p>Our system uses advanced AI to understand your crop problems in natural language.</p>
+        </div>
+
+        <div class="flow-diagram">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Input Processing</h3>
+                <p>Your query is converted into sentence embeddings using BERT</p>
+            </div>
+            
+            <div class="arrow">→</div>
+            
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Similarity Matching</h3>
+                <p>Cosine similarity finds the best match in our database</p>
+            </div>
+            
+            <div class="arrow">→</div>
+            
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Recommendation</h3>
+                <p>Get tailored advice for your specific crop issue</p>
+            </div>
+        </div>
+
+        <div class="formula">
+            <h3>Mathematical Formula</h3>
+            <code>CosineSimilarity(A, B) = (A · B) / (||A|| ||B||)</code>
+        </div>
+    </div>
+</section>
+{% endblock %}
