@@ -1,36 +1,9 @@
 # 🌱 CropCure - AI Agricultural Advisory System
 
+🌐 Live Demo: https://crop-cure-r0ob.onrender.com
+
 ## 🎯 Overview
 AgroBERT is an AI-powered agricultural advisory system that uses BERT-based semantic understanding to provide farmers with instant crop recommendations based on natural language problem descriptions.
-
-## 🧠 Core Algorithm
-
-### BERT-based Semantic Query Understanding + Cosine Similarity Matching
-
-**How it works:**
-1. **Input Processing**: Farmer's query is converted into sentence embeddings using pre-trained BERT model (all-MiniLM-L6-v2)
-2. **Similarity Computation**: Cosine similarity is calculated between query embedding and stored symptom embeddings
-3. **Best Match Selection**: Highest similarity score determines the recommended solution
-4. **Output Generation**: Returns disease identification, cause, fertilizer recommendation, and prevention tips
-
-**Mathematical Formula:**
-```
-CosineSimilarity(A, B) = (A · B) / (||A|| ||B||)
-```
-
-## 🏗️ System Architecture
-
-```
-Frontend (HTML/CSS/JS)
-        ↓
-Flask Backend API
-        ↓
-BERT Encoder (Sentence-BERT)
-        ↓
-Vector Similarity Engine
-        ↓
-Agricultural Recommendation Output
-```
 
 ## 🚀 Innovation Statement
 > "Transformer-based semantic understanding for context-aware agricultural recommendations."
@@ -40,7 +13,7 @@ Agricultural Recommendation Output
 - **Frontend**: HTML5, CSS3, JavaScript
 - **Backend**: Python Flask
 - **AI/ML**: Sentence Transformers, BERT (all-MiniLM-L6-v2)
-- **Libraries**: NumPy, Scikit-learn, Flask-CORS
+- **Libraries**: NumPy, Scikit-learn
 
 ## 📁 Project Structure
 
