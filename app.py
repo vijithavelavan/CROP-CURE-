@@ -1,3 +1,4 @@
+import os
 from flask import Flask, request, jsonify, render_template
 from flask_cors import CORS
 import numpy as np
@@ -236,10 +237,10 @@ def predict():
         return jsonify({'error': str(e)}), 500
 
 if __name__ == '__main__':
-    print("AgroBERT AI System Starting...")
+    print("CropCure AI System Starting...")
     print("Using Advanced TF-IDF + Semantic Matching for crop diagnosis")
     print("Microphone support enabled for voice input")
     print("Text-to-speech enabled for illiterate users")
     print("Languages supported: English, Tamil, Malayalam")
     print("Dynamic confidence scoring: 60-95%")
-    app.run(debug=True)
+    app.run(debug=False, host='0.0.0.0', port=int(os.environ.get('PORT', 5000)))

@@ -1,4 +1,4 @@
-# 🌱 AgroBERT - AI Agricultural Advisory System
+# 🌱 CropCure - AI Agricultural Advisory System
 
 ## 🎯 Overview
 AgroBERT is an AI-powered agricultural advisory system that uses BERT-based semantic understanding to provide farmers with instant crop recommendations based on natural language problem descriptions.
@@ -175,4 +175,4 @@ Built for agricultural innovation and farmer empowerment through AI technology.
 
 ---
 
-**AgroBERT** - Empowering farmers with AI-driven agricultural insights 🌾
+**CropCure** - Empowering farmers with AI-driven agricultural insights 🌾
